@@ -2,7 +2,7 @@ import os
 
 ENTRY = (
     "Boss: you renamed my file final_v7_REAL_FINAL, so I renamed my resignation "
-    "'quick question' and sent it at 6 p.m. on a Friday."
+    "'quick question' and sent it at 6 p.m. on a Friday. You replied 'thanks, makes sense.'"
 )
 GATE_MAX = 200
 
